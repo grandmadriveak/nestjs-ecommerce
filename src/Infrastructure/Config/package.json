@@ -1,0 +1,17 @@
+{
+  "name": "@ecommerce/config",
+  "version": "1.0.0",
+  "description": "",
+  "main": "main.ts",
+  "scripts": {
+    "build": "nest build"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@nestjs/common": "^11.1.9"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}

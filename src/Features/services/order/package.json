@@ -1,0 +1,23 @@
+{
+  "name": "order",
+  "version": "1.0.0",
+  "description": "",
+  "main": "main.ts",
+  "scripts": {
+    "build": "nest build",
+    "start": "nest start",
+    "format": "pretier",
+    "lint": "eslint",
+    "test": "test"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@nestjs/common": "^11.1.9",
+    "@nestjs/core": "^11.1.9",
+    "@nestjs/platform-express": "^11.1.9"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
